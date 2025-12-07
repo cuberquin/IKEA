@@ -1,0 +1,43 @@
+.ikea_logo {
+	width: 200px;
+	display: block;      /* transforme l'image en bloc */
+    margin: 0 auto;      /* centre horizontalement */
+}
+
+.billy_format {
+	display: flex;           /* active le mode flex */
+	align-items: flex-start;     /* aligne verticalement l'image et le texte */
+	gap: 300px;               /* espace entre l'image et le texte */
+	margin-top: 20px;    /* espace en haut */
+	margin-right: 20px;  /* espace à droite */
+	margin-bottom: 20px; /* espace en bas */
+	margin-left: 150px;   /* espace à gauche */
+}
+
+.billy_format img {
+  width: 500px;            /* taille de l'image */
+  height: auto;            /* garde les proportions */
+}
+
+.billy_couleur {
+    display: flex;             
+    gap: 10px;                 
+    align-items: center;        
+    margin-top: 20px;    
+	margin-right: 20px;  
+	margin-bottom: 20px; 
+	margin-left: 10px;   
+}
+
+
+.Prix {
+    font-size: 34px;   /* augmente la taille du texte */
+    font-weight: bold; /* garde le texte en gras */
+}
+
+
+/* Image Billy_chêne */
+.billy_chene {
+    width: 100px !important;               
+    height: auto !important;             
+    

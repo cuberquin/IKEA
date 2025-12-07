@@ -1,0 +1,61 @@
+.ikea_logo {
+    width: 200px;
+    display: block;
+    margin: 0 auto;
+}
+
+.billy_img {
+    width: 400px;
+    height: auto;
+}
+
+.billy_format {
+    display: flex;
+    align-items: flex-start;
+    gap: 300px;
+    margin-top: 20px;
+    margin-right: 20px;
+    margin-bottom: 20px;
+    margin-left: 150px;
+}
+
+.billy_format img {
+    width: 500px;
+    height: auto;
+}
+
+.billy_couleur {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    margin-top: 20px;
+    margin-right: 20px;
+    margin-bottom: 20px;
+    margin-left: 10px;
+}
+
+.add_to_cart {
+    display: inline-block;
+    background-color: #0058a3;
+    color: white;
+    padding: 5px 12px;
+    font-size: 17px;
+    border: none;
+    border-radius: 18px;
+    font-weight: bold;
+    margin: 30px auto;
+    text-decoration: none;
+    text-align: center;
+}
+
+.Prix {
+    font-size: 34px;
+    font-weight: bold;
+}
+
+.billy_chene {
+    width: 100px !important;
+    height: auto !important;
+}
+
+
